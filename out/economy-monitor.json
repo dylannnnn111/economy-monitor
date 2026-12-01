@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:46:52Z",
+ "generated_at": "2026-12-01T10:00:32Z",
  "headline": [
   {
    "measure": "inflation",
@@ -33,8 +33,8 @@
    "measure": "dwellings_approved_12m",
    "label": "Dwellings approved, last 12 months",
    "unit": "dwellings",
-   "value": 208176.0,
-   "as_of": "2026-09-01"
+   "value": 208395.0,
+   "as_of": "2026-10-01"
   },
   {
    "measure": "real_wage_growth",
@@ -1566,8 +1566,8 @@
    "cash_rate_target": 3.85,
    "real_cash_rate": 0.81,
    "unemployment_rate": 4.27,
-   "dwellings_approved": 18269.0,
-   "dwellings_approved_12m": 189572.0
+   "dwellings_approved": 18279.0,
+   "dwellings_approved_12m": 189582.0
   },
   {
    "month_label": "2025-08",
@@ -1578,8 +1578,8 @@
    "cash_rate_target": 3.6,
    "real_cash_rate": 0.64,
    "unemployment_rate": 4.23,
-   "dwellings_approved": 15256.0,
-   "dwellings_approved_12m": 189968.0
+   "dwellings_approved": 15258.0,
+   "dwellings_approved_12m": 189980.0
   },
   {
    "month_label": "2025-09",
@@ -1591,7 +1591,7 @@
    "real_cash_rate": 0.4,
    "unemployment_rate": 4.45,
    "dwellings_approved": 18630.0,
-   "dwellings_approved_12m": 193664.0
+   "dwellings_approved_12m": 193676.0
   },
   {
    "month_label": "2025-10",
@@ -1602,8 +1602,8 @@
    "cash_rate_target": 3.6,
    "real_cash_rate": 0.33,
    "unemployment_rate": 4.3,
-   "dwellings_approved": 17565.0,
-   "dwellings_approved_12m": 193291.0
+   "dwellings_approved": 17623.0,
+   "dwellings_approved_12m": 193361.0
   },
   {
    "month_label": "2025-11",
@@ -1614,8 +1614,8 @@
    "cash_rate_target": 3.6,
    "real_cash_rate": 0.35,
    "unemployment_rate": 4.3,
-   "dwellings_approved": 18581.0,
-   "dwellings_approved_12m": 195956.0
+   "dwellings_approved": 18583.0,
+   "dwellings_approved_12m": 196028.0
   },
   {
    "month_label": "2025-12",
@@ -1626,8 +1626,8 @@
    "cash_rate_target": 3.6,
    "real_cash_rate": 0.28,
    "unemployment_rate": 4.11,
-   "dwellings_approved": 15179.0,
-   "dwellings_approved_12m": 196817.0
+   "dwellings_approved": 15181.0,
+   "dwellings_approved_12m": 196891.0
   },
   {
    "month_label": "2026-01",
@@ -1638,8 +1638,8 @@
    "cash_rate_target": 3.6,
    "real_cash_rate": 0.26,
    "unemployment_rate": 4.08,
-   "dwellings_approved": 10701.0,
-   "dwellings_approved_12m": 194197.0
+   "dwellings_approved": 10720.0,
+   "dwellings_approved_12m": 194290.0
   },
   {
    "month_label": "2026-02",
@@ -1650,8 +1650,8 @@
    "cash_rate_target": 3.85,
    "real_cash_rate": 0.55,
    "unemployment_rate": 4.3,
-   "dwellings_approved": 19241.0,
-   "dwellings_approved_12m": 197183.0
+   "dwellings_approved": 19243.0,
+   "dwellings_approved_12m": 197278.0
   },
   {
    "month_label": "2026-03",
@@ -1662,8 +1662,8 @@
    "cash_rate_target": 4.1,
    "real_cash_rate": 0.62,
    "unemployment_rate": 4.29,
-   "dwellings_approved": 18148.0,
-   "dwellings_approved_12m": 199597.0
+   "dwellings_approved": 18157.0,
+   "dwellings_approved_12m": 199701.0
   },
   {
    "month_label": "2026-04",
@@ -1674,8 +1674,8 @@
    "cash_rate_target": 4.1,
    "real_cash_rate": 0.74,
    "unemployment_rate": 4.5,
-   "dwellings_approved": 17641.0,
-   "dwellings_approved_12m": 202568.0
+   "dwellings_approved": 17648.0,
+   "dwellings_approved_12m": 202679.0
   },
   {
    "month_label": "2026-05",
@@ -1686,8 +1686,8 @@
    "cash_rate_target": 4.35,
    "real_cash_rate": 0.78,
    "unemployment_rate": 4.4,
-   "dwellings_approved": 17241.0,
-   "dwellings_approved_12m": 202999.0
+   "dwellings_approved": 17298.0,
+   "dwellings_approved_12m": 203167.0
   },
   {
    "month_label": "2026-06",
@@ -1698,8 +1698,8 @@
    "cash_rate_target": 4.35,
    "real_cash_rate": 0.74,
    "unemployment_rate": 4.45,
-   "dwellings_approved": 19104.0,
-   "dwellings_approved_12m": 205556.0
+   "dwellings_approved": 19108.0,
+   "dwellings_approved_12m": 205728.0
   },
   {
    "month_label": "2026-07",
@@ -1710,8 +1710,8 @@
    "cash_rate_target": 4.35,
    "real_cash_rate": 0.73,
    "unemployment_rate": 4.5,
-   "dwellings_approved": 19291.0,
-   "dwellings_approved_12m": 206578.0
+   "dwellings_approved": 19355.0,
+   "dwellings_approved_12m": 206804.0
   },
   {
    "month_label": "2026-08",
@@ -1722,8 +1722,8 @@
    "cash_rate_target": 4.35,
    "real_cash_rate": 0.78,
    "unemployment_rate": 4.67,
-   "dwellings_approved": 17173.0,
-   "dwellings_approved_12m": 208495.0
+   "dwellings_approved": 17182.0,
+   "dwellings_approved_12m": 208728.0
   },
   {
    "month_label": "2026-09",
@@ -1734,8 +1734,8 @@
    "cash_rate_target": 4.6,
    "real_cash_rate": 0.76,
    "unemployment_rate": 4.74,
-   "dwellings_approved": 18311.0,
-   "dwellings_approved_12m": 208176.0
+   "dwellings_approved": 18404.0,
+   "dwellings_approved_12m": 208502.0
   },
   {
    "month_label": "2026-10",
@@ -1746,15 +1746,15 @@
    "cash_rate_target": 4.6,
    "real_cash_rate": 0.82,
    "unemployment_rate": 4.86,
-   "dwellings_approved": null,
-   "dwellings_approved_12m": null
+   "dwellings_approved": 17516.0,
+   "dwellings_approved_12m": 208395.0
   },
   {
    "month_label": "2026-11",
    "inflation": null,
    "trimmed_mean_inflation": null,
    "inflation_source": null,
-   "cash_rate": null,
+   "cash_rate": 4.83,
    "cash_rate_target": 4.85,
    "real_cash_rate": null,
    "unemployment_rate": null,
@@ -2069,10 +2069,10 @@
   {
    "source_id": "cash_rate",
    "mode": "live",
-   "rows": 142,
+   "rows": 143,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "cash_rate_target",
@@ -2080,7 +2080,7 @@
    "rows": 143,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "cpi_monthly_all_groups",
@@ -2088,7 +2088,7 @@
    "rows": 31,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "cpi_monthly_trimmed_mean",
@@ -2096,7 +2096,7 @@
    "rows": 31,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "cpi_quarterly_all_groups",
@@ -2104,7 +2104,7 @@
    "rows": 43,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "cpi_quarterly_trimmed_mean",
@@ -2112,15 +2112,15 @@
    "rows": 43,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "dwelling_approvals",
    "mode": "live",
-   "rows": 141,
+   "rows": 142,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "unemployment_rate",
@@ -2128,7 +2128,7 @@
    "rows": 142,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   },
   {
    "source_id": "wpi",
@@ -2136,7 +2136,7 @@
    "rows": 47,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-11-30"
+   "fetched_at": "2026-12-01"
   }
  ],
  "lineage": {
@@ -2335,9 +2335,9 @@
   "tests": 30
  },
  "contracts": {
-  "run_at": "2026-11-30T02:46:30Z",
+  "run_at": "2026-12-01T10:00:13Z",
   "mode": "live",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "sources": [
    {
     "id": "cpi_monthly_all_groups",
@@ -2391,16 +2391,16 @@
     "id": "dwelling_approvals",
     "label": "Dwelling units approved, total residential, Australia (original)",
     "status": "pass",
-    "rows": 141,
-    "latest": "2026-09",
+    "rows": 142,
+    "latest": "2026-10",
     "problems": []
    },
    {
     "id": "cash_rate",
     "label": "RBA cash rate target (monthly average)",
     "status": "pass",
-    "rows": 142,
-    "latest": "2026-10",
+    "rows": 143,
+    "latest": "2026-11",
     "problems": []
    },
    {
