@@ -1,7 +1,7 @@
 {
-  "run_at": "2026-12-04T10:41:52Z",
+  "run_at": "2026-12-05T02:56:52Z",
   "mode": "live",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "sources": [
     {
       "id": "cpi_monthly_all_groups",
