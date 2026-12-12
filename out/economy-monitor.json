@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:57:20Z",
+ "generated_at": "2026-12-12T11:14:53Z",
  "headline": [
   {
    "measure": "inflation",
@@ -2084,7 +2084,7 @@
    "rows": 143,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "cash_rate_target",
@@ -2092,7 +2092,7 @@
    "rows": 144,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "cpi_monthly_all_groups",
@@ -2100,7 +2100,7 @@
    "rows": 31,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "cpi_monthly_trimmed_mean",
@@ -2108,7 +2108,7 @@
    "rows": 31,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "cpi_quarterly_all_groups",
@@ -2116,7 +2116,7 @@
    "rows": 43,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "cpi_quarterly_trimmed_mean",
@@ -2124,7 +2124,7 @@
    "rows": 43,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "dwelling_approvals",
@@ -2132,7 +2132,7 @@
    "rows": 142,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "unemployment_rate",
@@ -2140,7 +2140,7 @@
    "rows": 142,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   },
   {
    "source_id": "wpi",
@@ -2148,7 +2148,7 @@
    "rows": 47,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-11"
+   "fetched_at": "2026-12-12"
   }
  ],
  "lineage": {
@@ -2347,9 +2347,9 @@
   "tests": 30
  },
  "contracts": {
-  "run_at": "2026-12-11T10:57:00Z",
+  "run_at": "2026-12-12T11:14:31Z",
   "mode": "live",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "sources": [
    {
     "id": "cpi_monthly_all_groups",
