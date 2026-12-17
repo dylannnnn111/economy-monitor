@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T09:31:39Z",
+ "generated_at": "2026-12-17T01:49:51Z",
  "headline": [
   {
    "measure": "inflation",
@@ -26,8 +26,8 @@
    "measure": "unemployment_rate",
    "label": "Unemployment rate",
    "unit": "%",
-   "value": 4.86,
-   "as_of": "2026-10-01"
+   "value": 4.83,
+   "as_of": "2026-11-01"
   },
   {
    "measure": "dwellings_approved_12m",
@@ -485,7 +485,7 @@
    "cash_rate": 1.5,
    "cash_rate_target": 1.5,
    "real_cash_rate": -0.21,
-   "unemployment_rate": 5.53,
+   "unemployment_rate": 5.52,
    "dwellings_approved": 16490.0,
    "dwellings_approved_12m": 226947.0
   },
@@ -881,7 +881,7 @@
    "cash_rate": 0.25,
    "cash_rate_target": 0.25,
    "real_cash_rate": -0.99,
-   "unemployment_rate": 6.94,
+   "unemployment_rate": 6.95,
    "dwellings_approved": 18233.0,
    "dwellings_approved_12m": 181661.0
   },
@@ -917,7 +917,7 @@
    "cash_rate": 0.1,
    "cash_rate_target": 0.1,
    "real_cash_rate": -1.02,
-   "unemployment_rate": 6.27,
+   "unemployment_rate": 6.28,
    "dwellings_approved": 13281.0,
    "dwellings_approved_12m": 189298.0
   },
@@ -989,7 +989,7 @@
    "cash_rate": 0.1,
    "cash_rate_target": 0.1,
    "real_cash_rate": -2.0,
-   "unemployment_rate": 4.74,
+   "unemployment_rate": 4.73,
    "dwellings_approved": 19411.0,
    "dwellings_approved_12m": 224861.0
   },
@@ -1061,7 +1061,7 @@
    "cash_rate": 0.1,
    "cash_rate_target": 0.1,
    "real_cash_rate": -3.7,
-   "unemployment_rate": 4.16,
+   "unemployment_rate": 4.17,
    "dwellings_approved": 10192.0,
    "dwellings_approved_12m": 225789.0
   },
@@ -1493,7 +1493,7 @@
    "cash_rate": 4.35,
    "cash_rate_target": 4.35,
    "real_cash_rate": 1.42,
-   "unemployment_rate": 4.12,
+   "unemployment_rate": 4.13,
    "dwellings_approved": 13321.0,
    "dwellings_approved_12m": 176596.0
   },
@@ -1541,7 +1541,7 @@
    "cash_rate": 4.01,
    "cash_rate_target": 3.85,
    "real_cash_rate": 1.01,
-   "unemployment_rate": 4.12,
+   "unemployment_rate": 4.11,
    "dwellings_approved": 16810.0,
    "dwellings_approved_12m": 184007.0
   },
@@ -1757,7 +1757,7 @@
    "cash_rate": 4.83,
    "cash_rate_target": 4.85,
    "real_cash_rate": null,
-   "unemployment_rate": null,
+   "unemployment_rate": 4.83,
    "dwellings_approved": null,
    "dwellings_approved_12m": null
   },
@@ -2084,7 +2084,7 @@
    "rows": 143,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "cash_rate_target",
@@ -2092,7 +2092,7 @@
    "rows": 144,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "cpi_monthly_all_groups",
@@ -2100,7 +2100,7 @@
    "rows": 31,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "cpi_monthly_trimmed_mean",
@@ -2108,7 +2108,7 @@
    "rows": 31,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "cpi_quarterly_all_groups",
@@ -2116,7 +2116,7 @@
    "rows": 43,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "cpi_quarterly_trimmed_mean",
@@ -2124,7 +2124,7 @@
    "rows": 43,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "dwelling_approvals",
@@ -2132,15 +2132,15 @@
    "rows": 142,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "unemployment_rate",
    "mode": "live",
-   "rows": 142,
+   "rows": 143,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   },
   {
    "source_id": "wpi",
@@ -2148,7 +2148,7 @@
    "rows": 47,
    "status": "pass",
    "problems": "",
-   "fetched_at": "2026-12-16"
+   "fetched_at": "2026-12-17"
   }
  ],
  "lineage": {
@@ -2347,9 +2347,9 @@
   "tests": 30
  },
  "contracts": {
-  "run_at": "2026-12-16T09:31:21Z",
+  "run_at": "2026-12-17T01:49:32Z",
   "mode": "live",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "sources": [
    {
     "id": "cpi_monthly_all_groups",
@@ -2387,8 +2387,8 @@
     "id": "unemployment_rate",
     "label": "Unemployment rate, persons, seasonally adjusted, Australia",
     "status": "pass",
-    "rows": 142,
-    "latest": "2026-10",
+    "rows": 143,
+    "latest": "2026-11",
     "problems": []
    },
    {
