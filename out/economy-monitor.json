@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:41:47Z",
+ "generated_at": "2026-12-19T23:55:54Z",
  "headline": [
   {
    "measure": "inflation",
@@ -2347,7 +2347,7 @@
   "tests": 30
  },
  "contracts": {
-  "run_at": "2026-12-19T00:41:23Z",
+  "run_at": "2026-12-19T23:55:35Z",
   "mode": "live",
   "as_of": "2026-12-19",
   "sources": [
